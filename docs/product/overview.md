@@ -37,6 +37,8 @@ Mejorar la colaboración durante la reunión para Team Leads y mandos medios que
 Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar.
 
 1. [product] [value] Los Team Leads salen a Miro, Docs o Notion durante la reunión porque Teams no les da un buen espacio de trabajo en vivo; si lo tuviera, dejarían de salir. (Sería falsa si salen porque el contenido ya vive ahí o porque su equipo lo impone.)
-2. [product] [viability] IT pagaría los USD 8 por usuario de Business Max si viera que resuelve un dolor visible de los mandos medios; hoy no lo ve. (Sería falsa si la decisión de IT depende solo del costo y no del uso.)
-3. [product] [value] "Pagamos por funciones que no usamos" significa que las funciones existentes no se descubren, no que nadie las quiera.
-4. [product] [value] El 37% de organizaciones con Slack o Google Chat activo refleja insatisfacción de los equipos con Teams, no una decisión heredada.
+2. [opportunity: colaboracion-en-vivo-reuniones] [viability] Cuando "colaboración" aparece en las renovaciones de cuentas grandes, es un motivo de compra de Business Max y no un comentario al pasar: si estuviera resuelta, IT de cuentas de 100+ licencias pagaría el upgrade. (Sería falsa si los decisores de IT dicen que no la tendrían en cuenta para decidir el plan, o que pesa menos que el costo.)
+3. [product] [viability] IT pagaría los USD 8 por usuario de Business Max si viera que resuelve un dolor visible de los mandos medios; hoy no lo ve. (Sería falsa si la decisión de IT depende solo del costo y no del uso.)
+4. [opportunity: colaboracion-en-vivo-reuniones] [value] Salir a una herramienta externa le cuesta participación a la reunión: quienes no tienen cuenta o práctica en Miro, Mural o FigJam dejan de aportar, y el conductor termina pasando a mano lo decidido. (Sería falsa si los participantes trabajan en la herramienta externa sin fricción y el conductor no dedica tiempo a pasar decisiones.)
+5. [product] [value] "Pagamos por funciones que no usamos" significa que las funciones existentes no se descubren, no que nadie las quiera.
+6. [product] [value] El 37% de organizaciones con Slack o Google Chat activo refleja insatisfacción de los equipos con Teams, no una decisión heredada.
